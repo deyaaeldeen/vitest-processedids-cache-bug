@@ -1,0 +1,8 @@
+{
+  "name": "consumer",
+  "version": "1.0.0",
+  "module": "index.js",
+  "dependencies": {
+    "my-lib": "file:../my-lib-v1"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "app",
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "my-lib": "workspace:*",
+    "consumer": "file:../../external/consumer",
+    "wrapper": "workspace:*"
+  },
+  "devDependencies": {
+    "vitest": "^4.1.2",
+    "vite": "~7.3.1"
+  }
+}
